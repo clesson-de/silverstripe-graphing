@@ -1,0 +1,9 @@
+nl:
+  Clesson\Silverstripe\Graphing\Forms\ChartField:
+    SINGULARNAME: 'Grafiekveld'
+    PLURALNAME: 'Grafiekvelden'
+    NO_DATA: 'Geen grafiekgegevens beschikbaar'
+  Clesson\Silverstripe\Graphing\Forms\LineChartField:
+    SINGULARNAME: 'Lijngrafiekveld'
+    PLURALNAME: 'Lijngrafiekvelden'
+

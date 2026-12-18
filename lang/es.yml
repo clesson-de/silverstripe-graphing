@@ -1,0 +1,9 @@
+es:
+  Clesson\Silverstripe\Graphing\Forms\ChartField:
+    SINGULARNAME: 'Campo de gráfico'
+    PLURALNAME: 'Campos de gráfico'
+    NO_DATA: 'No hay datos disponibles para el gráfico'
+  Clesson\Silverstripe\Graphing\Forms\LineChartField:
+    SINGULARNAME: 'Campo de gráfico de líneas'
+    PLURALNAME: 'Campos de gráfico de líneas'
+

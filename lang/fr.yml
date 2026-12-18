@@ -1,0 +1,9 @@
+fr:
+  Clesson\Silverstripe\Graphing\Forms\ChartField:
+    SINGULARNAME: 'Champ graphique'
+    PLURALNAME: 'Champs graphiques'
+    NO_DATA: 'Aucune donnée disponible pour le graphique'
+  Clesson\Silverstripe\Graphing\Forms\LineChartField:
+    SINGULARNAME: 'Champ graphique en courbes'
+    PLURALNAME: 'Champs graphiques en courbes'
+
