@@ -1,9 +1,17 @@
 {
     "name": "clesson-de/silverstripe-graphing",
-    "description": "Chart form fields for Silverstripe 6 CMS, rendered with Chart.js. Display-only — no data storage.",
+    "description": "Display-only chart form fields for Silverstripe CMS, rendered with Chart.js, to visualise data in the edit form.",
     "type": "silverstripe-vendormodule",
+    "keywords": [
+        "silverstripe",
+        "cms",
+        "charts",
+        "chart.js",
+        "formfield",
+        "data-visualization"
+    ],
+    "homepage": "https://github.com/clesson-de/silverstripe-graphing",
     "license": "BSD-3-Clause",
-    "keywords": ["silverstripe", "charts", "chart.js", "graphing", "forms"],
     "authors": [
         {
             "name": "Kai Feldmaier",
@@ -11,10 +19,17 @@
             "homepage": "https://clesson.de"
         }
     ],
+    "support": {
+        "issues": "https://github.com/clesson-de/silverstripe-graphing/issues",
+        "source": "https://github.com/clesson-de/silverstripe-graphing"
+    },
     "require": {
         "php": "^8.3",
         "silverstripe/framework": "^6",
         "silverstripe/admin": "^3"
+    },
+    "require-dev": {
+        "clesson-de/silverstripe-codeguard": "*"
     },
     "autoload": {
         "psr-4": {
@@ -26,15 +41,12 @@
             "client/admin/dist"
         ]
     },
-    "prefer-stable": true,
-    "minimum-stability": "dev",
-    "require-dev": {
-        "clesson-de/silverstripe-codeguard": "*"
-    },
     "config": {
         "allow-plugins": {
             "composer/installers": true,
             "silverstripe/vendor-plugin": true
         }
-    }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }
